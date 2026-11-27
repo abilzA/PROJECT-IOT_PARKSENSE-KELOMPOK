@@ -1,0 +1,256 @@
+{
+  "connections": [
+    [
+      "sensorA:VCC",
+      "esp:VIN",
+      "red",
+      []
+    ],
+    [
+      "sensorA:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "sensorA:TRIG",
+      "esp:D18",
+      "green",
+      []
+    ],
+    [
+      "sensorA:ECHO",
+      "esp:D34",
+      "blue",
+      []
+    ],
+    [
+      "sensorB:VCC",
+      "esp:VIN",
+      "red",
+      []
+    ],
+    [
+      "sensorB:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "sensorB:TRIG",
+      "esp:D19",
+      "green",
+      []
+    ],
+    [
+      "sensorB:ECHO",
+      "esp:D35",
+      "blue",
+      []
+    ],
+    [
+      "esp:D23",
+      "r0:1",
+      "green",
+      []
+    ],
+    [
+      "r0:2",
+      "l0:A",
+      "green",
+      []
+    ],
+    [
+      "l0:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:D22",
+      "r1:1",
+      "green",
+      []
+    ],
+    [
+      "r1:2",
+      "l1:A",
+      "green",
+      []
+    ],
+    [
+      "l1:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:D25",
+      "r2:1",
+      "green",
+      []
+    ],
+    [
+      "r2:2",
+      "l2:A",
+      "green",
+      []
+    ],
+    [
+      "l2:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:D26",
+      "r3:1",
+      "green",
+      []
+    ],
+    [
+      "r3:2",
+      "l3:A",
+      "green",
+      []
+    ],
+    [
+      "l3:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btnMode:1.l",
+      "esp:D15",
+      "gold",
+      []
+    ],
+    [
+      "btnMode:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "editor": "wokwi",
+  "version": 1,
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "attrs": {},
+      "top": 145,
+      "left": 20,
+      "id": "esp"
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "attrs": {
+        "distance": "8"
+      },
+      "top": 35,
+      "left": 300,
+      "id": "sensorA"
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "attrs": {
+        "distance": "25"
+      },
+      "top": 35,
+      "left": 560,
+      "id": "sensorB"
+    },
+    {
+      "attrs": {
+        "value": "220"
+      },
+      "type": "wokwi-resistor",
+      "left": 220,
+      "id": "r0",
+      "rotate": 90,
+      "top": 170
+    },
+    {
+      "type": "wokwi-led",
+      "attrs": {
+        "label": "Slot A green",
+        "color": "green"
+      },
+      "top": 170,
+      "left": 310,
+      "id": "l0"
+    },
+    {
+      "attrs": {
+        "value": "220"
+      },
+      "type": "wokwi-resistor",
+      "left": 220,
+      "id": "r1",
+      "rotate": 90,
+      "top": 230
+    },
+    {
+      "type": "wokwi-led",
+      "attrs": {
+        "label": "Slot A red",
+        "color": "red"
+      },
+      "top": 230,
+      "left": 310,
+      "id": "l1"
+    },
+    {
+      "attrs": {
+        "value": "220"
+      },
+      "type": "wokwi-resistor",
+      "left": 480,
+      "id": "r2",
+      "rotate": 90,
+      "top": 170
+    },
+    {
+      "type": "wokwi-led",
+      "attrs": {
+        "label": "Slot B green",
+        "color": "green"
+      },
+      "top": 170,
+      "left": 570,
+      "id": "l2"
+    },
+    {
+      "attrs": {
+        "value": "220"
+      },
+      "type": "wokwi-resistor",
+      "left": 480,
+      "id": "r3",
+      "rotate": 90,
+      "top": 230
+    },
+    {
+      "type": "wokwi-led",
+      "attrs": {
+        "label": "Slot B red",
+        "color": "red"
+      },
+      "top": 230,
+      "left": 570,
+      "id": "l3"
+    },
+    {
+      "left": 40,
+      "type": "wokwi-pushbutton",
+      "top": 350,
+      "id": "btnMode",
+      "attrs": {
+        "color": "yellow"
+      }
+    }
+  ],
+  "author": "ParkSense",
+  "dependencies": {}
+}
